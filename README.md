@@ -97,3 +97,7 @@ MIT. Copyright (c) 2026 RBL Industries LLC.
 - [yaml-type-coercion-auditor](https://github.com/0xelitesystem/yaml-type-coercion-auditor) that tool decides what the YAML parser turned your token into, this one decides what the expression evaluator does with the value the parser produced.
 - [cron-plain-english-reader](https://github.com/0xelitesystem/cron-plain-english-reader) for the other half of a workflow trigger, the schedule.
 - [electron-release-matrix-auditor](https://github.com/0xelitesystem/electron-release-matrix-auditor) reads a whole workflow file, where this one evaluates a single expression.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
